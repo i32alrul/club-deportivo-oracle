@@ -1,0 +1,5 @@
+# Solo se suben los scripts del proyecto del club deportivo (no los apuntes ni los enunciados)
+*
+!.gitignore
+!README.md
+!club_*.sql
